@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+# Extension Frontend Dependencies and Builds
+extension/node_modules/
+extension/dist/
+*.tsbuildinfo
+.eslintcache
+# Editor & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

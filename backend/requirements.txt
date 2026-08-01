@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+python-dotenv
+pydantic
+pdfplumber
+youtube-transcript-api
+rank_bm25
+sentence-transformers
+structlog
+slowapi
+SQLAlchemy
